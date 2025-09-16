@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+openai-whisper
+moviepy==1.0.3
+pydub
+
+transformers
+langchain-community
+langchain
+ollama
+nltk
+srt
+
+PyQt5
+qdarkstyle
+matplotlib
+numpy
